@@ -1,14 +1,14 @@
 ﻿# Daily Sync Package: Google Tasks & Calendar
 
 
-**Last Updated:** November 30, 2026
+**Last Updated:** December 1, 2026
 **Target:** ChatGPT Context / Daily Briefing
 
 
 ---
 
 
-## 📅 Upcoming Calendar Events (Next 7 Days: Nov 30 – Dec 7, 2026)
+## 📅 Upcoming Calendar Events (Next 7 Days: Dec 1 – Dec 8, 2026)
 
 
 *No events scheduled for the next 7 days.*
@@ -21,6 +21,10 @@
 
 
 ### Default List
+* Update Claude Code to test /ship & run /status audit *(Reminder/Due: Dec 2, 2026)*
+* Use weekly $500 Claude Duet credits before reset *(Reminder/Due: Dec 1, 2026)*
+* Audit Next Gen Zaps before Dec 1 & test free Zapier MCP *(Reminder/Due: Nov 29, 2026)*
+* Reply to OpenAI Support (#21048581) with Ads ID to opt out *(Reminder/Due: Nov 30, 2026)*
 * Register for Zapier 'Stop building in Zapier' webinar (Dec 2) *(Reminder/Due: Nov 29, 2026)*
 * Test Claude Code experimental Code Mode & Refero/AssemblyAI MCPs *(Reminder/Due: Nov 26, 2026)*
 * Use Google Voice (714) 987-2221 before Dec 17 expiration *(Reminder/Due: Nov 24, 2026)*
