@@ -1,17 +1,20 @@
 ﻿# Daily Sync Package: Google Tasks & Calendar
 
 
-**Last Updated:** December 3, 2026
+**Last Updated:** December 4, 2026
 **Target:** ChatGPT Context / Daily Briefing
 
 
 ---
 
 
-## 📅 Upcoming Calendar Events (Next 7 Days: Dec 3 – Dec 10, 2026)
+## 📅 Upcoming Calendar Events (Next 7 Days: Dec 4 – Dec 11, 2026)
 
 
-*No events scheduled for the next 7 days.*
+* **Lift: Full Body 45**
+  * **Date/Time:** Dec 4, 2026, 06:00 AM – 06:45 AM PST
+  * **Calendar:** Primary
+  * **Notes:** Jermaine Johnson's Full Body 45, or another Guide-compatible full body class on Peloton. Reset weights: RDL 45 (50 once 12+ reps), lawn mower row 45, reverse lunge 35-40, goblet squat 45, OHP 25, ches
 
 
 ---
