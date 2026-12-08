@@ -1,14 +1,14 @@
 ﻿# Daily Sync Package: Google Tasks & Calendar
 
 
-**Last Updated:** December 7, 2026
+**Last Updated:** December 8, 2026
 **Target:** ChatGPT Context / Daily Briefing
 
 
 ---
 
 
-## 📅 Upcoming Calendar Events (Next 7 Days: Dec 7 – Dec 14, 2026)
+## 📅 Upcoming Calendar Events (Next 7 Days: Dec 8 – Dec 15, 2026)
 
 
 *No events scheduled for the next 7 days.*
@@ -21,6 +21,10 @@
 
 
 ### Default List
+* Review CA SB-122 tax exemptions (Dec 18) & $40 OpenAI credits (Jan 1) *(Reminder/Due: Dec 14, 2026)*
+* Research Oracle Fusion Claw for ERP/AI consulting positioning *(Reminder/Due: Dec 10, 2026)*
+* Test Grok Build (@Build), Claude Apps & Anam plugin *(Reminder/Due: Dec 9, 2026)*
+* Back up Claude Dispatch memory & tasks before turn-off *(Reminder/Due: Dec 8, 2026)*
 * Follow up with Carla Agustin / Jay on Skool *(Reminder/Due: Nov 29, 2026)*
 
 
