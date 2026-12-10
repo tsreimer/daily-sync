@@ -1,14 +1,14 @@
 ﻿# Daily Sync Package: Google Tasks & Calendar
 
 
-**Last Updated:** December 8, 2026
+**Last Updated:** December 9, 2026
 **Target:** ChatGPT Context / Daily Briefing
 
 
 ---
 
 
-## 📅 Upcoming Calendar Events (Next 7 Days: Dec 8 – Dec 15, 2026)
+## 📅 Upcoming Calendar Events (Next 7 Days: Dec 9 – Dec 16, 2026)
 
 
 *No events scheduled for the next 7 days.*
