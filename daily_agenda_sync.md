@@ -1,17 +1,20 @@
 ﻿# Daily Sync Package: Google Tasks & Calendar
 
 
-**Last Updated:** December 9, 2026
+**Last Updated:** December 10, 2026
 **Target:** ChatGPT Context / Daily Briefing
 
 
 ---
 
 
-## 📅 Upcoming Calendar Events (Next 7 Days: Dec 9 – Dec 16, 2026)
+## 📅 Upcoming Calendar Events (Next 7 Days: Dec 10 – Dec 17, 2026)
 
 
-*No events scheduled for the next 7 days.*
+* **Follow Up Appointment with Dr. T Fan, MD**
+  * **Date/Time:** Dec 16, 2026, 07:40 AM – 08:20 AM PST
+  * **Calendar:** Primary
+  * **Notes:** Arrive by 7:40 AM Appointment Time: Starts at 8:00 AM Phone: 714-477-8490 Please arrive 20 minutes early to complete the check-in process.   -  You can check in the day prior on MyChart.  What to Brin
 
 
 ---
