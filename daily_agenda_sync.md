@@ -1,14 +1,14 @@
 ﻿# Daily Sync Package: Google Tasks & Calendar
 
 
-**Last Updated:** December 11, 2026
+**Last Updated:** December 12, 2026
 **Target:** ChatGPT Context / Daily Briefing
 
 
 ---
 
 
-## 📅 Upcoming Calendar Events (Next 7 Days: Dec 11 – Dec 18, 2026)
+## 📅 Upcoming Calendar Events (Next 7 Days: Dec 12 – Dec 19, 2026)
 
 
 * **Follow Up Appointment with Dr. T Fan, MD**
@@ -24,10 +24,8 @@
 
 
 ### Default List
-* Review CA SB-122 tax exemptions (Dec 18) & $40 OpenAI credits (Jan 1) *(Reminder/Due: Dec 14, 2026)*
 * Research Oracle Fusion Claw for ERP/AI consulting positioning *(Reminder/Due: Dec 10, 2026)*
 * Test Grok Build (@Build), Claude Apps & Anam plugin *(Reminder/Due: Dec 9, 2026)*
-* Back up Claude Dispatch memory & tasks before turn-off *(Reminder/Due: Dec 8, 2026)*
 * Follow up with Carla Agustin / Jay on Skool *(Reminder/Due: Nov 29, 2026)*
 
 
@@ -41,6 +39,8 @@
 ## ✅ Recently Completed Tasks
 
 
+* Back up Claude Dispatch memory & tasks before turn-off
+* Review CA SB-122 tax exemptions (Dec 18) & $40 OpenAI credits (Jan 1)
 * Claim free monthly ChatGPT Ads credits for Reimer Original
 * Check OpenAI $500/mo API credit eligibility & Sign in with ChatGPT tools
 * Review ChatGPT Workspace admins before Nov 24 change
@@ -54,5 +54,3 @@
 * Use Google Voice (714) 987-2221 before Dec 17 expiration
 * Evaluate Claude Fable 5.2 & run /claude-api migrate audit
 * Review AssemblyAI Voice Standard Bench for client voice architectures
-* Benchmark AssemblyAI-TTS-1 & Anam Cara-4.1 for voice agents
-* Test ChatGPT Oracle QuickStart ($250 credit) & Accounting plugins
