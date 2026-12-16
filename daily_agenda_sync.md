@@ -1,14 +1,14 @@
 ﻿# Daily Sync Package: Google Tasks & Calendar
 
 
-**Last Updated:** December 14, 2026
+**Last Updated:** December 15, 2026
 **Target:** ChatGPT Context / Daily Briefing
 
 
 ---
 
 
-## 📅 Upcoming Calendar Events (Next 7 Days: Dec 14 – Dec 21, 2026)
+## 📅 Upcoming Calendar Events (Next 7 Days: Dec 15 – Dec 22, 2026)
 
 
 * **Follow Up Appointment with Dr. T Fan, MD**
@@ -24,6 +24,10 @@
 
 
 ### Default List
+* Reply to Michael Graziano on Skool *(Reminder/Due: Dec 14, 2026)*
+* Log Fish Audio Plus ($66/yr) in Spend Tracker & verify apps *(Reminder/Due: Dec 16, 2026)*
+* Audit Claude Code prompts & test GPT-6.3 Astra *(Reminder/Due: Dec 15, 2026)*
+* Activate Claude Duet & use $500/week credits (ends Jan 8) *(Reminder/Due: Dec 14, 2026)*
 * Research Oracle Fusion Claw for ERP/AI consulting positioning *(Reminder/Due: Dec 10, 2026)*
 * Test Grok Build (@Build), Claude Apps & Anam plugin *(Reminder/Due: Dec 9, 2026)*
 * Follow up with Carla Agustin / Jay on Skool *(Reminder/Due: Nov 29, 2026)*
