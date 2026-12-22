@@ -1,14 +1,14 @@
 ﻿# Daily Sync Package: Google Tasks & Calendar
 
 
-**Last Updated:** December 21, 2026
+**Last Updated:** December 22, 2026
 **Target:** ChatGPT Context / Daily Briefing
 
 
 ---
 
 
-## 📅 Upcoming Calendar Events (Next 7 Days: Dec 21 – Dec 28, 2026)
+## 📅 Upcoming Calendar Events (Next 7 Days: Dec 22 – Dec 29, 2026)
 
 
 *No events scheduled for the next 7 days.*
@@ -21,6 +21,10 @@
 
 
 ### Default List
+* Evaluate Vercel Token Pass ($5/mo), Supabase MCP & Smoothr *(Reminder/Due: Dec 28, 2026)*
+* Register for Jan 2027 Claude+Zapier workshops & Dec 31 promos *(Reminder/Due: Dec 27, 2026)*
+* Test Claude Code voice/broadcast mode & Quick Write *(Reminder/Due: Dec 22, 2026)*
+* Log Grok/X Premium ($300/yr) in Spend Tracker & verify Drive access *(Reminder/Due: Dec 21, 2026)*
 * Reply to Michael Graziano on Skool *(Reminder/Due: Dec 14, 2026)*
 * Log Fish Audio Plus ($66/yr) in Spend Tracker & verify apps *(Reminder/Due: Dec 16, 2026)*
 * Audit Claude Code prompts & test GPT-6.3 Astra *(Reminder/Due: Dec 15, 2026)*
