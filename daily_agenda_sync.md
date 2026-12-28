@@ -1,17 +1,20 @@
 ﻿# Daily Sync Package: Google Tasks & Calendar
 
 
-**Last Updated:** December 27, 2026
+**Last Updated:** December 28, 2026
 **Target:** ChatGPT Context / Daily Briefing
 
 
 ---
 
 
-## 📅 Upcoming Calendar Events (Next 7 Days: Dec 27 – Jan 3, 2027)
+## 📅 Upcoming Calendar Events (Next 7 Days: Dec 28 – Jan 4, 2027)
 
 
-*No events scheduled for the next 7 days.*
+* **🏨 Book Bali Hotel — InterContinental Jimbaran Bay (Jul 28, 2027)**
+  * **Date/Time:** Jan 4, 2027 (All Day)
+  * **Calendar:** Primary
+  * **Notes:** Book the InterContinental Bali Resort at Jimbaran Bay for the 1-night layover on July 28, 2027. 📋 DETAILS: • Check-in: July 28, 2027 • Check-out: July 29, 2027 • 2 guests (Todd & Mai Do) • Est. cost:
 
 
 ---
