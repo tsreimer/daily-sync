@@ -1,14 +1,14 @@
 ﻿# Daily Sync Package: Google Tasks & Calendar
 
 
-**Last Updated:** December 28, 2026
+**Last Updated:** December 29, 2026
 **Target:** ChatGPT Context / Daily Briefing
 
 
 ---
 
 
-## 📅 Upcoming Calendar Events (Next 7 Days: Dec 28 – Jan 4, 2027)
+## 📅 Upcoming Calendar Events (Next 7 Days: Dec 29 – Jan 5, 2027)
 
 
 * **🏨 Book Bali Hotel — InterContinental Jimbaran Bay (Jul 28, 2027)**
@@ -24,6 +24,10 @@
 
 
 ### Default List
+* Review X/Grok CA tax deadline (Dec 30) & Jan 1 OpenAI renewal *(Reminder/Due: Dec 28, 2026)*
+* Migrate to Opus/Sonnet 5.6 & use 2x holiday usage promos *(Reminder/Due: Dec 29, 2026)*
+* Test HeyGen HyperFrames MCP & Zapier 0-task MCP promo *(Reminder/Due: Jan 1, 2027)*
+* Verify Dec 23–26 security alerts (Vercel, Google, Claude, ElevenLabs) *(Reminder/Due: Dec 28, 2026)*
 * Evaluate Vercel Token Pass ($5/mo), Supabase MCP & Smoothr *(Reminder/Due: Dec 28, 2026)*
 * Register for Jan 2027 Claude+Zapier workshops & Dec 31 promos *(Reminder/Due: Dec 27, 2026)*
 * Test Claude Code voice/broadcast mode & Quick Write *(Reminder/Due: Dec 22, 2026)*
