@@ -1,14 +1,14 @@
 ﻿# Daily Sync Package: Google Tasks & Calendar
 
 
-**Last Updated:** December 30, 2026
+**Last Updated:** December 31, 2026
 **Target:** ChatGPT Context / Daily Briefing
 
 
 ---
 
 
-## 📅 Upcoming Calendar Events (Next 7 Days: Dec 30 – Jan 6, 2027)
+## 📅 Upcoming Calendar Events (Next 7 Days: Dec 31 – Jan 7, 2027)
 
 
 * **🏨 Book Bali Hotel — InterContinental Jimbaran Bay (Jul 28, 2027)**
@@ -24,7 +24,6 @@
 
 
 ### Default List
-* Review X/Grok CA tax deadline (Dec 30) & Jan 1 OpenAI renewal *(Reminder/Due: Dec 28, 2026)*
 * Migrate to Opus/Sonnet 5.6 & use 2x holiday usage promos *(Reminder/Due: Dec 29, 2026)*
 * Test HeyGen HyperFrames MCP & Zapier 0-task MCP promo *(Reminder/Due: Jan 1, 2027)*
 * Verify Dec 23–26 security alerts (Vercel, Google, Claude, ElevenLabs) *(Reminder/Due: Dec 28, 2026)*
@@ -51,6 +50,7 @@
 ## ✅ Recently Completed Tasks
 
 
+* Review X/Grok CA tax deadline (Dec 30) & Jan 1 OpenAI renewal
 * Back up Claude Dispatch memory & tasks before turn-off
 * Review CA SB-122 tax exemptions (Dec 18) & $40 OpenAI credits (Jan 1)
 * Claim free monthly ChatGPT Ads credits for Reimer Original
@@ -65,4 +65,3 @@
 * Wake initech-inquirer-staging Supabase project if needed
 * Use Google Voice (714) 987-2221 before Dec 17 expiration
 * Evaluate Claude Fable 5.2 & run /claude-api migrate audit
-* Review AssemblyAI Voice Standard Bench for client voice architectures
