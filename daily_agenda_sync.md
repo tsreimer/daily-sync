@@ -1,14 +1,14 @@
 ﻿# Daily Sync Package: Google Tasks & Calendar
 
 
-**Last Updated:** December 31, 2026
+**Last Updated:** January 1, 2027
 **Target:** ChatGPT Context / Daily Briefing
 
 
 ---
 
 
-## 📅 Upcoming Calendar Events (Next 7 Days: Dec 31 – Jan 7, 2027)
+## 📅 Upcoming Calendar Events (Next 7 Days: Jan 1 – Jan 8, 2027)
 
 
 * **🏨 Book Bali Hotel — InterContinental Jimbaran Bay (Jul 28, 2027)**
